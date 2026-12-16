@@ -1,0 +1,8 @@
+/node_modules/
+/.next/
+/out/
+/work/
+/generated_images/
+.env*
+*.log
+.DS_Store
